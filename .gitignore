@@ -3,9 +3,9 @@ Cargo.lock
 **/test_snapshots
 *.rs.bk
 .DS_Store
-.env
-.env.*
 /target/
 /target_local/
 .md-*
 hidden
+.gitignore
+node_modules
